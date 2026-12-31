@@ -1,0 +1,81 @@
+@import "./css/styles/bootstrap.min.css";
+@import "./css/styles/bootstrap-grid.min.css";
+@import "./css/styles/bootstrap-reboot.min.css";
+@import "./css/styles/animate.css";
+@import "./css/styles/owl.carousel.css";
+@import "./css/styles/owl.theme.css";
+@import "./css/styles/owl.transitions.css";
+@import "./css/styles/magnific-popup.css";
+@import "./css/styles/jquery.countdown.css";
+@import "./css/styles/style.css";
+@import "./css/colors/scheme-01.css";
+@import "./css/styles/coloring.css";
+
+/* Navigation positioning fix */
+header.transparent.header-light {
+  position: relative;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background-color: #ffffff;
+}
+
+.nft-slider {
+  margin: 0;
+  padding: 0 36px;
+}
+
+.nft-slider .slick-slide > div {
+  padding: 0 12px;
+}
+
+.nft-slider .slick-prev,
+.nft-slider .slick-next {
+  z-index: 2;
+  width: 40px;
+  height: 40px;
+}
+
+.nft-slider .slick-prev {
+  left: 0;
+}
+
+.nft-slider .slick-next {
+  right: 0;
+}
+
+.nft-slider .slick-prev:before,
+.nft-slider .slick-next:before {
+  font-size: 28px;
+  color: #8364e2;
+}
+
+.nft-skeleton-meta {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.nft__item .skeleton-box,
+.nft_coll .skeleton-box,
+.author_list .skeleton-box,
+.item_info .skeleton-box,
+.profile_avatar .skeleton-box {
+  display: block;
+}
+
+#loadmore {
+  border: none;
+  cursor: pointer;
+}
+
+.d-item {
+  display: block;
+}
+
+@media (max-width: 767px) {
+  .nft-slider {
+    padding: 0 28px;
+  }
+}
